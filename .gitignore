@@ -177,3 +177,5 @@ pyrightconfig.json
 
 # 데이터셋
 datas/
+outputs/
+.claude/
